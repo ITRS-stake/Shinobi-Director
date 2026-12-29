@@ -1,0 +1,17 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>忍界导播台</title><link rel="icon" href="/logo.svg"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/overview.css"><script type="module" src="/app.js"></script></head>
+<body><template id="desk"><div class="desk">
+<div class="top"><img src="/logo.svg"><h1>忍界导播台</h1><small>SHINOBI　/　STUDIO　0.3</small><span class="grow"></span><span id="connection"></span><button id="float">悬浮小窗</button><button id="copy">复制 OBS 地址</button><a href="/out" target="_blank" rel="noopener">查看输出 ↗</a><time></time></div>
+<main>
+<div class="sources"><label>数据源<select id="source"><option value="demo">模拟演练</option><option value="local">本机 · 13222</option><option value="cloud">公网服务器</option></select></label>
+<label class="event">赛事<select id="event" disabled></select></label><button id="reload" title="刷新公开赛事">↻</button>
+<label class="matches">预览对局<select id="match"></select></label><label>局次<select id="game"></select></label></div>
+<div class="monitors">
+<div class="pv"><div class="bar"><b>●　预览　PVW</b><span id="pvTitle"></span></div><div class="screen" id="pv"></div></div>
+<div class="pg"><div class="bar"><b id="lamp">○　播出　PGM</b><span id="pgTitle"></span></div><div class="screen" id="pg"></div></div></div>
+<div class="details"><span id="feed"></span><span class="grow"></span><span id="onair"></span></div>
+<div class="rack">
+<div class="bank"><div class="legend">预览场景 <span>数字键 1 – 5</span><div class="grow"></div><label id="layoutField" hidden>直播布局 <select id="layout"><option value="frame">画框 + 底栏</option><option value="strip">仅底栏</option></select></label><div id="pages"><button id="prev">‹</button><span id="page"></span><button id="next">›</button></div></div><div id="scenes"></div></div>
+<div class="controls"><div class="legend">平滑转场 <select id="speed"><option value="250">0.25 秒</option><option value="450" selected>0.45 秒</option><option value="800">0.8 秒</option></select></div><div class="takes"><button id="take">推送播出　<span>SPACE</span></button><button id="clear">清屏</button></div></div>
+</div>
+<div class="help"><span>OBS 浏览器源　<b>1920 × 1080</b>　·　http://127.0.0.1:13230/out</span><span id="onDeck">选择仅影响预览，播出后锁定对局并同步公开数据</span></div>
+<div id="toast" role="status"></div></main></div></template></body></html>

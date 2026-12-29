@@ -1,0 +1,8 @@
+/runtime/
+/node_modules/
+/cloud.txt
+*.exe
+*.ico
+*.log
+.env*
+/tests/*.png
